@@ -128,3 +128,6 @@ This is a living repo. I keep coming back to add notes and fix things when I lea
 ---
 
 *Mohamed Solaiman — still learning, still coding*
+
+## Last Updated
+June 2024
